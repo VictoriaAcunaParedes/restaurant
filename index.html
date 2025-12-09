@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Restaurantcito</title>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-azulito" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand col-2" href="#"><img class="logo-chefcito" src="assets/img/chefcito.png"
+                    alt="logo-chefcito"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active fs-3" aria-current="page" href="#">Inicio</a>
+                    <a class="nav-link fs-3" href="#">Nuestros Platos</a>
+                    <a class="nav-link fs-3" href="#">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <h1 class="text-center my-1 display-1 fw-medium">Restaurantcito</h1>
+        <div class="text-center my-5">
+            <!-- button trigger modal -->
+            <button type="button" class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                Reserva tu mesa aqui
+            </button>
+            <!-- Modal -->
+            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">Bienvenido al Restaurantcito</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <label class="form-label">Nombre:</label>
+                                <input class="form-control mb-2" type="text">
+                                <label class="form-label">Numero de personas:</label>
+                                <input class="form-control mb-2" type="number">
+                                <label class="form-label">Fecha:</label>
+                                <input class="form-control mb-3" type="date">
+                                <button class="btn btn-primary w-100">Enviar Reserva</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- cards -->
+    <section class="container my-5">
+        <h2 class="text-center my-5 display-5 fw-normal">Nuestros Platos</h2>
+        <div class="row gap-5 justify-content-evenly" id="cards">
+            <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                <img src="assets/img/pato-naranja.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Pato a la Naranja</h5>
+                    <p class="card-text">Pechuga de pato asada, compañado de patatas al romero con ensalada de rucula organica.</p>
+                    <button class="btn btn-primary" data-bs-toggle="popover" data-bs-title="Alergenos | Kcal" data-bs-content="Frutos secos - Sulfitos | 704 kcal">Detalle</button>
+                </div>
+            </div>
+            <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                <img src="assets/img/lubina.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Lubina con Ratatouille</h5>
+                    <p class="card-text">Lubina al horno con salsa casera de espinacas y panko tostado, acompañada con Ratatouille.</p>
+                    <button class="btn btn-primary" data-bs-toggle="popover" data-bs-title="Alergenos | Kcal" data-bs-content="Pescado - Gluten - Leche | 489 kcal">Detalle</button>
+                </div>
+            </div>
+            <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                <img src="assets/img/yakiniku.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Yakiniku</h5>
+                    <p class="card-text">Entrecot de ternera con salsa japonesa, acompañado con verduras y patatas aderezadas.</p>
+                    <button class="btn btn-primary" data-bs-toggle="popover" data-bs-title="Alergenos | Kcal" data-bs-content="Sesamo - Soja - Gluten | 730 kcal">Detalle</button>
+                </div>
+            </div>
+            <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                <img src="assets/img/magret-pato.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Magret de Pato</h5>
+                    <p class="card-text">Acompañado de una salsa de ciruela casera, patatas, zanahorias baby y judias verdes.</p>
+                    <button class="btn btn-primary" data-bs-toggle="popover" data-bs-title="Alergenos | Kcal" data-bs-content=" -- | 665 kcal">Detalle</button>
+                </div>
+            </div>
+            <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                <img src="assets/img/solomillo.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">solomillo de cerdo</h5>
+                    <p class="card-text">Acompañado de girgolas salteadas,  aderezado con salsa asiatica y ensalada con cacahuetes.</p>
+                    <button class="btn btn-primary" data-bs-toggle="popover" data-bs-title="Alergenos | Kcal" data-bs-content=" Sulfitos - Frutos secos - Soja - Gluten | 491 kcal">Detalle</button>
+                </div>
+            </div>
+            <div class="card col-10 col-sm-10 col-md-5 col-lg-3 p-0">
+                <img src="assets/img/entrecot.webp" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Entrecot de ternera</h5>
+                    <p class="card-text">Aderezado con salsa de mostaza antigua, con chalotas caramelizadas y patatas al romero.</p>
+                    <button class="btn btn-primary" data-bs-toggle="popover" data-bs-title="Alergenos | Kcal" data-bs-content="Sulfitos - Mostaza | 794 kcal">Detalle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- opiniones -->
+    <section class="opinions">
+        <h2 class="text-center mb-5">Nuestros Clientes Opinan</h2>
+
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="d-flex flex-column align-items-center">
+                        <p class="fs-4 fst-italic text-center w-75">"Excelente atención, comida con temperatura
+                            perfecta."</p>
+                        <h5 class="fw-bold mt-3">– Judy Roa</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex flex-column align-items-center">
+                        <p class="fs-4 fst-italic text-center w-75">"Buenismo servicio, la comida me transporto a mi
+                            ciudad natal"</p>
+                        <h5 class="fw-bold mt-3">– Sergio Bellini</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex flex-column align-items-center">
+                        <p class="fs-4 fst-italic text-center w-75">"Celebramos nuestro aniversario, cada detalle hizo
+                            magica la velada."</p>
+                        <h5 class="fw-bold mt-3">– Victoria Reyes</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex flex-column align-items-center">
+                        <p class="fs-4 fst-italic text-center w-75">"Muy buena atencion, y platos deliciosos! Volveria
+                            mil veces."</p>
+                        <h5 class="fw-bold mt-3">– Rafaela Ortega</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="d-flex flex-column align-items-center">
+                        <p class="fs-4 fst-italic text-center w-75">"Ambiente agradable, la mejor experiencia culinaria
+                            de la ciudad."</p>
+                        <h5 class="fw-bold mt-3">– Cesar San Martin</h5>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Medios de pago -->
+    <section class="py-5 bg-azulito text-white d-none d-lg-block">
+        <div class="container d-flex justify-content-between py-5">
+            <h2 class="display-5 fw-medium">Medios de Pago</h2>
+            <div class="d-flex gap-5">
+                <i class="fa-brands fa-cc-visa fa-4x"></i>
+                <i class="fa-brands fa-cc-mastercard fa-4x"></i>
+                <i class="fa-brands fa-cc-amex fa-4x"></i>
+                <i class="fa-brands fa-cc-paypal fa-4x"></i>
+                <i class="fa-brands fa-cc-diners-club fa-4x"></i>
+                <i class="fa-brands fa-cc-discover fa-4x"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container py-5">
+            <div class="row justify-content-evenly justify-content-md-between">
+                <div class="col-10 col-sm-10 col-md-6 mb-5 mb-md-0">
+                    <h5 class="mb-5 fs-1">Contacto y Ubicación</h5>
+                    <p><strong>Alfredo Linguini</strong></p>
+                    <p><i class="fa-solid fa-phone"></i> +56911111111</p>
+                    <p><i class="fa-solid fa-envelope"></i> alfredo.linguini@restaurantcito.cl</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Calle Falsa 123</p>
+                </div>
+                <div class="col-10 col-sm-10 col-md-6 mb-5 mb-md-0">
+                    <h5 class="mb-5 fs-1">Desarrollado por Curso 0044</h5>
+                    <div class="d-flex justify-content-evenly">
+                        <p><i class="fa-brands fa-square-github fa-3x" data-bs-toggle="tooltip" data-bs-title="GitHub"></i></p>
+                        <p><i class="fa-brands fa-linkedin fa-3x" data-bs-toggle="tooltip" data-bs-title="Linkedin"></i></p>
+                        <p><i class="fa-brands fa-instagram fa-3x" data-bs-toggle="tooltip" data-bs-title="Instagram"></i></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <script src="https://kit.fontawesome.com/84826d4a17.js" crossorigin="anonymous"></script>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
