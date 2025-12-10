@@ -1,0 +1,22 @@
+pwd -> "print working directory", muestra la ruta en la cual nos encontramos
+ls -> lista las carpetas y archivos que tenemos en la ubicacion actual
+ls -a -> la lista anterior + los elementos ocultos
+clear -> limpiar terminal
+cd +"nombre carpeta"-> "change directory", cambiar de directorio
+cd .. -> nos devuelve a la carpeta padre
+mkdir + "nombrecarpeta" -> crea una nueva carpeta
+touch + "nombre.extension" -> crea un nuevo archivos
+rm + "nombre.extension" -> eliminar archivo, usar con cautela
+rm -r + "nombrecarpeta" -> elimina carpeta
+mv + nombreCarpeta/ nombreUbicacionFinal/ -> Mueve carpeta a otra ubicacion
+
+git init -> inicializa Git en la carpeta del archivo
+git status -> Muestra el estado actual del repositorio
+git add . -> agrega todos los archivos
+git commit -m "mensajeDescriptivo" -> Guarda los cambios en el repositorio
+git log -> muestra el historial de commits
+git push -> sube los commits a remoto (github)
+
+
+
+
